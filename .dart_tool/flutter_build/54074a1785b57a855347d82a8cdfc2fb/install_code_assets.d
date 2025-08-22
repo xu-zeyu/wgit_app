@@ -1,0 +1,1 @@
+ /Users/zeyuxu/Documents/company/wgit/wgit_app/.dart_tool/flutter_build/54074a1785b57a855347d82a8cdfc2fb/native_assets.json: 
